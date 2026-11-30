@@ -23,15 +23,14 @@ The design covers:
 
 ## Drawings
 
-| Ground floor: fittings and conduits | Typical floor (1st–3rd): fittings and conduits |
-|:---:|:---:|
-| ![Ground floor wiring](ground_floor_wiring.png) | ![Typical floor wiring](typical_floor_wiring.png) |
+Together, the AutoCAD drawing (`EEE4418.dwg`) and the report include:
 
-| One unit: fittings and conduits | Main distribution board (MDB) diagram |
-|:---:|:---:|
-| ![Unit wiring](unit_wiring.png) | ![MDB diagram](mdb_diagram.png) |
-
-More drawings are in the report: the switchboard, SDB, emergency and roof diagrams.
+- Ground floor, typical floor (1st–3rd) and roof plans
+- Fittings and conduit layouts for the ground floor, the typical floor, one unit and the roof
+- Switchboard connection diagrams for the floors, garage and roof
+- Sub-distribution board (SDB) diagrams
+- Emergency switchboard and emergency SDB diagrams
+- Main distribution board (MDB) and emergency MDB diagrams
 
 ---
 
@@ -137,9 +136,8 @@ The roof perimeter is 2 × (69′11″ + 63′2″) ≈ 266 ft. With one arreste
 
 | File | Description |
 |---|---|
-| `EEE4418.dwg` | AutoCAD drawing: floor plans, fittings, conduit layout and board diagrams |
-| `Residential_Electrical_Wiring_Report.pdf` | Full report: layouts, legends, diagrams and all calculations |
-| `*.png` | Drawing previews used in this README |
+| `EEE4418.dwg` | AutoCAD drawing: floor plans, fittings and conduit layout |
+| `Residential_Electrical_Wiring_Report.pdf` | Full report: layouts, legends, board diagrams and all calculations |
 
 ## How to open the drawing
 
