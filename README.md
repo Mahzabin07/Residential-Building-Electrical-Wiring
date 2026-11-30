@@ -20,6 +20,12 @@ The design covers:
 📄 **Full report:** [Residential_Electrical_Wiring_Report.pdf](Residential_Electrical_Wiring_Report.pdf)
 
 ---
+## Built with
+
+| Tool | Used for |
+|---|---|
+| **AutoCAD** | Floor plans, fittings layout, conduit routing and wiring drawings (`EEE4418.dwg`) |
+| **Microsoft Word** | Technical report with calculations and board diagrams |
 
 ## Drawings
 
